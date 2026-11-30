@@ -50,7 +50,7 @@
         <awssdk.version>2.57.7</awssdk.version>
         <awssdk.version>2.59.5</awssdk.version>
         <asm.version>9.11.1</asm.version>
-        <shedlock.version>7.11.0</shedlock.version>
+        <shedlock.version>7.12.0</shedlock.version>
         <okhttp.version>5.5.1</okhttp.version>
         <okio.version>3.18.2</okio.version>
         <tests>none()</tests>
