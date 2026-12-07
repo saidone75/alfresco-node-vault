@@ -130,8 +130,6 @@ This does not imply 256-bit quantum security or a guarantee against future attac
 
 The [NIST Post-Quantum Cryptography FAQ](https://csrc.nist.gov/projects/post-quantum-cryptography/faqs)
 discusses quantum attacks on symmetric cryptography and the long-term security of AES-256.
-ANV does not currently implement post-quantum public-key algorithms such as ML-KEM;
-its encryption keys are derived from a shared secret stored in HashiCorp Vault.
 
 ### Notes about FIPS compliance
 
