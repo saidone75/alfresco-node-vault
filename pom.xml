@@ -46,8 +46,7 @@
     </scm>
     <properties>
         <java.version>21</java.version>
-        <spring-cloud.version>2025.1.4</spring-cloud.version>
-        <awssdk.version>2.57.7</awssdk.version>
+        <spring-cloud.version>2026.0.0</spring-cloud.version>
         <awssdk.version>2.59.10</awssdk.version>
         <asm.version>9.11.1</asm.version>
         <shedlock.version>7.12.0</shedlock.version>
