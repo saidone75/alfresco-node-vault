@@ -122,6 +122,17 @@ Both algorithms use JCA APIs with an explicitly selected Bouncy Castle provider.
 
 The default salt length is 16 bytes. Existing ANV v1 payloads retain their own algorithm and KDF parameters.
 
+### Quantum resistance
+
+ANV uses AES-256-GCM or ChaCha20-Poly1305 with 256-bit keys. These symmetric algorithms
+are considered resistant to known quantum attacks, assuming strong secret material and correct use.
+This does not imply 256-bit quantum security or a guarantee against future attacks.
+
+The [NIST Post-Quantum Cryptography FAQ](https://csrc.nist.gov/projects/post-quantum-cryptography/faqs)
+discusses quantum attacks on symmetric cryptography and the long-term security of AES-256.
+ANV does not currently implement post-quantum public-key algorithms such as ML-KEM;
+its encryption keys are derived from a shared secret stored in HashiCorp Vault.
+
 ### Notes about FIPS compliance
 
 FIPS 140 compliance depends on the deployment and is the responsibility of the integrator.
