@@ -2,11 +2,11 @@
 
 <img src="images/document-store-nonsense.png" alt="A long-nosed filing cabinet offers a file to a waiting gentleman while an endless bill coils around his feet." width="380">
 
-> There once was a document store<br>
-> That always required a bit more.<br>
-> To open one file,<br>
-> You'd wait quite a while,<br>
-> Then be billed for waiting some more.
+There once was a document store<br>
+That always required a bit more;<br>
+&emsp;&emsp;To open one file,<br>
+&emsp;&emsp;You'd wait quite a while,<br>
+Then be billed for waiting some more.
 
 Alfresco Node Vault is an open-source solution for archiving historical documents outside Alfresco,
 reducing the active repository while keeping documents accessible through REST APIs and allowing
